@@ -1,0 +1,93 @@
+package miniaeroporto00;
+import java.util.Scanner;
+public class Miniaeroporto00 {
+
+  
+    public static void main(String[] args) {
+        Scanner leia = new Scanner (System.in);
+        String nome;
+        int op;
+        
+        System.out.println("Bem-Vindo ao aeroporto!");
+        
+        System.out.println("Informe o seu nome: ");
+        nome = leia.nextLine();
+        
+        System.out.println(nome+" chegou cedo no aeroporto entao descida: ");
+        System.out.println("[1] Ir para a fila espera a sua vez?");
+        System.out.println("[2] Ir comer algo enquanto espera?");
+        op = leia.nextInt();
+        if (op == 1) {
+            System.out.println(nome+" escolheu espera a na fila ate chega a sua vez!");
+            System.out.println("Agora apos ter feito o check-in "+nome+" precisa escolher se: ");
+            System.out.println("[1] Ir para a sala de espera para entra no aviao?");
+            System.out.println("[2] Ir comer algo pois esta com fome?");
+            System.out.println("[3] Ir ao banheiro pois esta apertado?");
+            op = leia.nextInt();
+            if (op == 1) {
+                System.out.println(nome+" escolheu ir para a sala de espera e teve um bom voo!");
+            }else if (op == 2) {
+                System.out.println(nome+" escolheu ir comer algo enquanto espera o aviao!");
+                System.out.println(nome+" esta de barriga cheia agora tem que decidir se: ");
+                System.out.println("[1] vai ao banheiro?");
+                System.out.println("[2] ir para sala de espera para espera pelo voo?");
+                op = leia.nextInt();
+                if (op == 1) {
+                    System.out.println(nome+" escolheu ir ao banheiro!");
+                    System.out.println("Corra seu voo esta sendo chamado!");
+            }else if (op == 2) {
+                System.out.println(nome+" escolheu ir para a sala de espera e teve um bom voo!");
+            }else{
+                    System.out.println("Operacaao invalida!");
+            }
+            }else if (op == 3) {
+                System.out.println(nome+" escolheri ir ao banheiro pois esta apertado!");
+                System.out.println(nome+" agora tem que escolher se: ");
+                System.out.println("[1] Comer algo pois ficou com fome");
+                System.out.println("[2] Ir para a sala de espera espera o aviao?");
+                op = leia.nextInt();
+                if (op == 1) {
+                    System.out.println(nome+" escolheu ir comer algo enquanto espera!");
+                    System.out.println("Corra seu voo esta sendo chamado!");
+            }else if (op == 2) {
+                System.out.println(nome+" escolheu ir para a sala de espera e teve um bom voo!");
+            }else{
+                    System.out.println("Operacao invalida!");
+            }
+            }else{
+                System.out.println("Operacao invalida!");
+            }
+        }else if (op == 2) {
+            System.out.println(nome+" escolheu ir comer algo enquanto espera!");
+            System.out.println(nome+" agora precisa escolher se: ");
+            System.out.println("[1] Ir ao banheiro pois esta apertado?");
+            System.out.println("[2] Ir para a fila fazer checj-in?");
+            op = leia.nextInt();
+            if (op==1) {
+                System.out.println(nome+" escolher ir ao banheiro!");
+                System.out.println(nome+" corra a fila do check-in esta quase encerrando!");
+        }else if (op == 2) {
+            System.out.println(nome+" escolheu ir para a fila e fez o check-in!");
+            System.out.println("Agora "+nome+" tem que descidir se: ");
+            System.out.println("[1] Ir ao banheiro?");
+            System.out.println("[2] Ir para a sala de espera para entra no aviao?");
+            op = leia.nextInt();
+            if (op == 1) {
+                System.out.println(nome+" escolheu ir ao banheiro!");
+                System.out.println("Corra voce vai perde o voo!");
+        }else if (op == 2) {
+            System.out.println(nome+" escolheu ir para sala de espera e teve um bom voo!");
+        }else{
+                System.out.println("Operacao invalida!");
+        }
+        }else{
+                System.out.println("Opercao invalida!");
+        }
+        }else{
+            System.out.println("Operacao invalida!");
+        }
+        System.out.println("Fim da operacao!!");
+        leia.close();
+    }
+    
+}
